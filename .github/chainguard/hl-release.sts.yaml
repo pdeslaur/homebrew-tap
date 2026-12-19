@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/octo-sts/app/refs/heads/main/pkg/octosts/octosts.TrustPolicy.json
+# Allows the Release workflow of pdeslaur/hl, run for a release tag or by
+# hand from main, to update Formula/hl.rb here.
+issuer: https://token.actions.githubusercontent.com
+# GitHub names the owner and repository with their IDs in the subject.
+subject_pattern: repo:pdeslaur@1692704/hl@1476888605:ref:refs/(tags/v[0-9][^:]*|heads/main)
+claim_pattern:
+    event_name: (release|workflow_dispatch)
+    job_workflow_ref: pdeslaur/hl/\.github/workflows/release\.yaml@refs/(tags/v[0-9].*|heads/main)
+
+permissions:
+    contents: write
