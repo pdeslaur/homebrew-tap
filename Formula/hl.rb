@@ -2,28 +2,28 @@
 class Hl < Formula
   desc "Declarative homelab deployment in CUE and Go"
   homepage "https://github.com/pdeslaur/hl"
-  version "0.5.1"
+  version "0.5.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/pdeslaur/hl/releases/download/v0.5.1/hl_0.5.1_darwin_arm64.tar.gz"
-      sha256 "cba9e55519ff7d2d1da929c39a4593defc3e41b8e4fbd72daabfe259f74e53cc"
+      url "https://github.com/pdeslaur/hl/releases/download/v0.5.2/hl_0.5.2_darwin_arm64.tar.gz"
+      sha256 "24f653aea7eaea1b4099164cac0e1ea8b173d34ddaa5782ce784441066b8e86f"
     end
     on_intel do
-      url "https://github.com/pdeslaur/hl/releases/download/v0.5.1/hl_0.5.1_darwin_amd64.tar.gz"
-      sha256 "5316a8eeed9b22efa20e0e4a0acb7bbde6d984eca75fcf07a2640deaf16a939d"
+      url "https://github.com/pdeslaur/hl/releases/download/v0.5.2/hl_0.5.2_darwin_amd64.tar.gz"
+      sha256 "869b3e63f253b08647042d552a1c4eb3d81c7664d3e04eee61adee522dea0b88"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pdeslaur/hl/releases/download/v0.5.1/hl_0.5.1_linux_arm64.tar.gz"
-      sha256 "c9261c7d1df10c0f5b3c456d3d24c4eef30ad6248831ded5f5be0387d1d29044"
+      url "https://github.com/pdeslaur/hl/releases/download/v0.5.2/hl_0.5.2_linux_arm64.tar.gz"
+      sha256 "7e4e25df73672d94cc970a71f517c52d6b953cddc71027e1f80d3d72904748c9"
     end
     on_intel do
-      url "https://github.com/pdeslaur/hl/releases/download/v0.5.1/hl_0.5.1_linux_amd64.tar.gz"
-      sha256 "b2c9cc2d603b84a100c2e98040beb62855d9c1315e400f442a43179f6c54e1f2"
+      url "https://github.com/pdeslaur/hl/releases/download/v0.5.2/hl_0.5.2_linux_amd64.tar.gz"
+      sha256 "410ab0b1b2148bd7292c8f71cce84b32a71a9557ab707c6df6aee8a2e416f88e"
     end
   end
 
